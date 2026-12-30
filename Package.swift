@@ -15,8 +15,8 @@ let package = Package(
   targets: [
       .binaryTarget(
         name: "GodToolsShared",
-        url: "https://cruglobal.jfrog.io/artifactory/swift-snapshots-local/CruGlobal/GodToolsShared/GodToolsShared-1.4.0-SNAPSHOT.52187765455.xcframework.zip",
-        checksum: "01b59266d06cbf251d371900b652be64365c7ccb53e1087ef09c8dd5b4cdd8ae"
+        url: "https://cruglobal.jfrog.io/artifactory/swift-snapshots-local/CruGlobal/GodToolsShared/GodToolsShared-1.4.0-SNAPSHOT.52680680792.xcframework.zip",
+        checksum: "c549e84b6633bbb5cd63cce0f2ec25f31ef76d33756ac45a8ff8e84f0af859c4"
       )
   ]
 )
